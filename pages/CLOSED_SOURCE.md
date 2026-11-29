@@ -102,6 +102,7 @@ This sublist only contains applications that are closed-source.
 * [Cover Screen Trackpad](https://play.google.com/store/apps/details?id=com.june8llc.covertrackpad) `IAP` 💰 - Turns a Samsung foldable's cover screen into a rear trackpad while the phone is open: a finger on the back moves a pointer on the main display, and a tap clicks. `Proprietary`
 * [Panda Gamepad Pro](https://play.google.com/store/apps/details?id=com.panda.gamepad) `Paid` `IAP` 💰 - Keymapper for games `Proprietary`
 * [RealMouse](https://play.google.com/store/apps/details?id=com.redlee90.realmouse) - Control the mouse using a virtual touchpad. Designed for secondary displays. `Proprietary`
+* [Yono PC Keyboard](https://github.com/yonukitube/Yono-PC-keyboard) - A desktop-style Android keyboard with Shizuku integration. `Proprietary`
 
 ### Network
 
