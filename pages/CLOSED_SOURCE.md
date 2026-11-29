@@ -64,6 +64,7 @@ This sublist only contains applications that are closed-source.
 * [SetEdit: Settings Editor](https://play.google.com/store/apps/details?id=com.netvor.settings.database.editor) - View and edit settings from the system, global, and secure tables `Proprietary`
 * [UbikiTouch](https://play.google.com/store/apps/details?id=eu.toneiv.ubktouch) `IAP` 💰 - Add custom swipe-from-edge gestures to Android `Proprietary`
 * [zFont 3](https://play.google.com/store/apps/details?id=com.htetznaing.zfont2) `Ads` `IAP` 💰 - Emoji & Font Changer `Proprietary`
+* [YonoDuck Bata](https://github.com/yonukitube/YonoDuck) - An interactive floating Android pet with Shizuku-powered touch interaction. `Proprietary`
 
 ### Development utilities
 
