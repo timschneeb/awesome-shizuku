@@ -139,6 +139,9 @@ This sublist only contains applications that are closed-source.
 
 * [ShizuShell](https://play.google.com/store/apps/details?id=com.noxinfinity.shell) - ADB shell using Shizuku `Proprietary`
 
+### Press
+
+* [Press](https://github.com/yonukitube/Press) - Press `Proprietary`
 
 > [!NOTE]
 > Using [rish](pages/RISH.md), you can create a local ADB shell with any terminal emulator, such as Termux.
