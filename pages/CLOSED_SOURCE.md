@@ -95,6 +95,7 @@ This sublist only contains applications that are closed-source.
 
 * [PGT: GFX, Launcher & Optimizer](https://play.google.com/store/apps/details?id=inc.trilokia.pubgfxtool.free) `Ads` - Additional settings for PUBG `Proprietary`
   * [PGT+: Pro GFX, Launcher & Optimizer](https://play.google.com/store/apps/details?id=inc.trilokia.pubgfxtool) `Paid` 💰 - Additional settings for PUBG `Proprietary`
+  * [Press](https://github.com/yonukitube/Press) - Press `Proprietary`
 
 ### Input methods
 
