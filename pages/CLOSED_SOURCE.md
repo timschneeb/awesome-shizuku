@@ -134,6 +134,7 @@ This sublist only contains applications that are closed-source.
 * [AppDash](https://play.google.com/store/apps/details?id=flar2.appdashboard) `7-day trial` `Paid` 💰 - An app manager that makes it easy to manage APKs and apps installed on your device `Proprietary`
 * [Ice Box](https://play.google.com/store/apps/details?id=com.catchingnow.icebox) `IAP` 💰 - Freeze or hide apps using Shizuku `Proprietary`
 * [Package Name Scripter](https://play.google.com/store/apps/details?id=in.ms.packagenamesscripter) - Manage installed apps using Shizuku or create ADB scripts to enable, disable, uninstall, reinstall, or run other app-related ADB commands. `Proprietary`
+* [GooplePlay](https://github.com/yonukitube/GooplePlay-Repository) - An Android app store for discovering applications hosted on GitHub and installing their APK releases using Shizuku. `Proprietary`
 
 ### Terminals
 
