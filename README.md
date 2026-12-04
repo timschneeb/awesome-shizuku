@@ -533,6 +533,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
 * [Privacify](https://github.com/robinsrk/privacify) - Privacy control center: permission scanner, sensor-usage timeline and privacy score, with Root/Shizuku advanced hardware controls. `Apache-2.0`
 * [PrivacyFlip](https://f-droid.org/packages/io.github.dorumrr.privacyflip/) - Manage your device privacy based on lock/unlock state `MIT` [(Source code)](https://github.com/dorumrr/privacyflip)
 * [RedirectGuard](https://github.com/rdevz-ph/RedirectGuard) - Intercepts unwanted ad redirects and deep links to prompt before opening external apps, terminating redirected processes with Shizuku `Apache-2.0`
+* [TempDeGoogle](https://github.com/aianime0012-coder/TempDeGoogle) - Reversible Graphene-style privacy sandbox: freezes Google packages via Shizuku, blocks Google/telemetry traffic with a local VPN firewall, inspects app trackers, and isolates apps in a Work Profile `MIT`
 
 ### Productivity
 
