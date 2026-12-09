@@ -33,6 +33,7 @@ This sublist only contains applications that are closed-source.
   - [Vendor-specific](#vendor-specific)
     - [Samsung OneUI](#samsung-oneui)
     - [MIUI](#miui)
+    - [Chinese ROMs (vivo / OPPO / Xiaomi CN)](#chinese-roms-vivo--oppo--xiaomi-cn)
 
 --------------------
 
@@ -153,3 +154,7 @@ This sublist only contains applications that are closed-source.
 #### MIUI
 
 * [FpsSwitcher](https://play.google.com/store/apps/details?id=com.ysy.fpsswitcher) `Paid` 💰 - Refresh rate shortcut switch for HyperOS/MIUI `Proprietary`
+
+#### Chinese ROMs (vivo / OPPO / Xiaomi CN)
+
+* [Android CN System Enhancer](https://github.com/dx9901mk5/Android-CN-System-Enhancer) `IAP` 💰 - Fixes for Chinese-ROM phones (vivo/OPPO/Xiaomi CN): swap the stock voice assistant for Gemini, pause photo cloud sync, hide ADB/dev options from banking apps, Google Maps Timeline fix, silent APK install `Proprietary`
