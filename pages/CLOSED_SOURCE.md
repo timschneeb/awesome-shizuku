@@ -79,6 +79,7 @@ This sublist only contains applications that are closed-source.
 
 ### File management
 * [AirData UAV](https://play.google.com/store/apps/details?id=com.airdata.uav.app) - Drone flight analysis and fleet management platform with [access to /Android/Data](https://app.airdata.com/wiki/Help/Granting+Permissions+in+Android+13+and+14) `Proprietary`
+* [DX File Manager](https://play.google.com/store/apps/details?id=com.dx9901mk5.filemanager) `IAP` 💰 - Multi-pane file manager with floating windows and cloud/NAS mounts; reads/writes Android/data & obb and batch-installs APKs via Shizuku using its free [DX_Helper](https://github.com/dx9901mk5/DX_fileManager) companion APK. `Proprietary`
 * [File Manager Plus](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager)  `Ads` `IAP` 💰 - Can manage your files and folders, whether on local device, NAS storage (via sftp, ftp, webdav or smb) or in the cloud (e.g. Google Drive). Supports Shizuku for Android/data, Android/obb and partly /. `Proprietary`
 * [FV File Manager](https://play.google.com/store/apps/details?id=com.folderv.file) - File manager to [access Android/data and Android/obb](https://folderv.com/2023/11/24/access-Android-data-and-Android-obb-on-Android-14/) `Proprietary`
 * [MiXplorer](https://xdaforums.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/#post-23109280) ✨ - File manager that can batch install APKs and access Android/data and obb using Shizuku `Proprietary`
