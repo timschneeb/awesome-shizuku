@@ -132,7 +132,7 @@
 
 
 > [!NOTE]
-> Using [rish](pages/RISH.md), 您可以使用任何终端模拟器（例如 Termux）创建本地 ADB shell。
+> Using [rish](RISH.md), 您可以使用任何终端模拟器（例如 Termux）创建本地 ADB shell。
 
 ### Vendor-specific
 
