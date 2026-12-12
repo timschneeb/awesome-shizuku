@@ -141,7 +141,7 @@ This sublist only contains applications that are closed-source.
 
 
 > [!NOTE]
-> Using [rish](pages/RISH.md), you can create a local ADB shell with any terminal emulator, such as Termux.
+> Using [rish](RISH.md), you can create a local ADB shell with any terminal emulator, such as Termux.
 
 ### Vendor-specific
 
