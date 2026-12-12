@@ -107,6 +107,7 @@ This sublist only contains applications that are closed-source.
 
 ### Network
 
+* [BandLock](https://github.com/nourddinak/BandLock) - Locks Wi-Fi to 5 GHz or 2.4 GHz per network, so the phone stops jumping to the slow band of a same-name router or repeater. Shizuku grants permissions in one tap and switches access points instantly. No root, no ads. `Proprietary`
 * [Netmonitor](https://play.google.com/store/apps/details?id=com.parizene.netmonitor) `Ads` `IAP` 💰 - Monitor cellular (2G/3G/4G/5G) and WiFi networks: signal strength, cell tower info and network diagnostics `Proprietary`
 * [NetWall](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) `IAP` 💰 - Another app firewall that doesn't depend on a local VPN or root `Proprietary`
 
