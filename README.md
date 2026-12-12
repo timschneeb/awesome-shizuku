@@ -78,9 +78,8 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
   - [Core](#core)
   - [Filesystem](#filesystem)
   - [System](#system)
-  - [Power](#power)
 - [Miscellaneous content](#miscellaneous-content)
-- [Rish shell](#rish-shell)
+- [Rish shell](pages/RISH.md)
 - [Annotations](#annotations)
 - [License](#license)
 
