@@ -135,6 +135,7 @@ This sublist only contains applications that are closed-source.
 * [Ice Box](https://play.google.com/store/apps/details?id=com.catchingnow.icebox) `IAP` 💰 - Freeze or hide apps using Shizuku `Proprietary`
 * [Package Name Scripter](https://play.google.com/store/apps/details?id=in.ms.packagenamesscripter) - Manage installed apps using Shizuku or create ADB scripts to enable, disable, uninstall, reinstall, or run other app-related ADB commands. `Proprietary`
 * [TrimGuard](https://play.google.com/store/apps/details?id=zret.cacgimrt) `IAP` 💰 - Cleans every app's cache in one tap with pm trim-caches, lists installed apps with size and last use, and blocks per-app network access without a VPN through Shizuku or root. No ads. `Proprietary`
+ 
 ### Terminals
 
 * [ShizuShell](https://play.google.com/store/apps/details?id=com.noxinfinity.shell) - ADB shell using Shizuku `Proprietary`
