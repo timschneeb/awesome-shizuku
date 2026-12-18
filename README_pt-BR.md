@@ -78,9 +78,8 @@ Pull requests são bem-vindos. Veja [Contribuindo](CONTRIBUTING.md) para dicas. 
   - [Core](#core)
   - [Filesystem](#filesystem)
   - [System](#system)
-  - [Power](#power)
 - [Miscellaneous content](#miscellaneous-content)
-- [Rish shell](#rish-shell)
+- [Rish shell](pages/RISH_pt-BR.md)
 - [Annotations](#annotations)
 - [License](#license)
 

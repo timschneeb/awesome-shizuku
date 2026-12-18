@@ -78,9 +78,8 @@ Shizuku 允許普通應用程式在非root 裝置上使用 ADB 直接使用權�
   - [Core](#core)
   - [Filesystem](#filesystem)
   - [System](#system)
-  - [Power](#power)
 - [Miscellaneous content](#miscellaneous-content)
-- [Rish shell](#rish-shell)
+- [Rish shell](pages/RISH_tw.md)
 - [Annotations](#annotations)
 - [License](#license)
 
