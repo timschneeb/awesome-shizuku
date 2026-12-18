@@ -650,7 +650,7 @@ Pull requests são bem-vindos. Veja [Contribuindo](CONTRIBUTING.md) para dicas. 
 #### MIUI
 
 * [Aura](https://github.com/tgvdufuture/Aura) - App de LED de notificação RGB personalizado para o POCO X8 Pro, com cores e animações por app, por contato e por grupo `MIT`
-* [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - Correção de codec Bluetooth para o Xiaomi HyperOS: restaura o codec e o bitrate escolhidos para cada fone após reconexões A2DP, usando Shizuku mais automação de interface por acessibilidade. `GPL-3.0`
+* [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - Restaura o codec e a taxa de bits escolhidos para cada fone Bluetooth após a reconexão no Xiaomi HyperOS. O Shizuku ajuda a configurar novos fones; a automação por acessibilidade é opcional e vem desativada por padrão. `GPL-3.0`
 * [FiveGSwitcher](https://play.google.com/store/apps/details?id=com.ysy.switcherfiveg) `Paid` 💰 - Atalho para ligar/desligar o 5G no HyperOS/MIUI `GPL-3.0` [(Código-fonte)](https://github.com/ysy950803/FiveGSwitcher)
 * [FxxkMIUIAd](https://github.com/qhy040404/FxxkMIUIAd) - Desative os anúncios da MIUI com custo mínimo `Apache-2.0`
 * [HyperOS FCM Fix](https://github.com/dingwen07/hyperos-fcm-fix) - Mantém o Google Play Services sem restrições no HyperOS para que as notificações push do FCM cheguem na hora `GPL-3.0`
