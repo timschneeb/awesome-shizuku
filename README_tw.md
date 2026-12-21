@@ -523,12 +523,12 @@ Shizuku 允許普通應用程式在非root 裝置上使用 ADB 直接使用權�
 ### Productivity
 
 * [Blink](https://github.com/character-flat/Blink) - 常駐且高度可自訂的 20-20-20 護眼定時器，使用 Shizuku 將自身加入 Android 電池最佳化白名單 `GPL-3.0`
-* [ClipHistory](https://github.com/saroo98/cliphistory-android) - ClipHistory seamlessly saves the text you copy, so you can find and copy it again later. Works with any keyboard, with one-tap copy from Quick Settings and a super clean, highly customizable design. Passwords auto-delete if you want, and screenshots are blocked. Encrypted, private and 100% offline. `MIT`
 * [Cresto](https://github.com/Nevodev/Cresto) - 待辦應用，具備 AI 快速記錄、日曆同步和提醒；其快速設定中的畫面擷取功能透過 Shizuku shell 取得螢幕畫面。 `Apache-2.0`
 * [Curbox](https://f-droid.org/packages/neth.iecal.curbox/) ✨ - 減少螢幕成癮並檢視使用分析的工具 `GPL-3.0` [(原始碼)](https://github.com/curbox-app/curbox-android)
 * [DetoxDroid](https://github.com/flxapps/DetoxDroid) - 數位排毒：讓您使用手機，而不是讓手機使用您 `GPL-3.0`
 * [HyperCopy](https://github.com/1812z/HyperCopy) - 剪貼簿直達應用工具：監控複製的連結，並透過 Shizuku 或 LSPosed 直接在對應應用中開啟。 `Proprietary`
 * [input-leaf](https://github.com/anasvhora284/input-leaf) - Input Leap/Deskflow 的 Android 用戶端：透過區域網路使用 PC 滑鼠和鍵盤控制手機，使用 Shizuku 輸入注入，無需 root。 `Apache-2.0`
+* [Klipino](https://github.com/saroo98/klipino) - 離線儲存文字和圖片的剪貼簿歷程記錄。透過 Shizuku 在背景記錄複製的內容，支援搜尋、置頂和資料夾分類。可從快速設定再次複製，無需更換輸入法。 `GPL-3.0-only`
 * [quickdash](https://github.com/Balajitechlabs/quickdash) - 懸浮生產力面板，具備 UPI/PayPal 收款和聊天捷徑；Shizuku 橋接可解鎖特權系統功能。 `GPL-3.0`
 * [Sefirah](https://github.com/shrimqy/Sefirah-Android) - Windows-Android 整合工具，實現剪貼簿、通知、檔案、簡訊和通話同步；Shizuku 可在 Android 10+ 上啟用剪貼簿。 `GPL-3.0`
 
