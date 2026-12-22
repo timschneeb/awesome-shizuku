@@ -79,9 +79,8 @@ Shizuku 允许普通应用程序在非root 设备上使用 ADB 直接使用权�
   - [Core](#core)
   - [Filesystem](#filesystem)
   - [System](#system)
-  - [Power](#power)
 - [Miscellaneous content](#miscellaneous-content)
-- [Rish shell](#rish-shell)
+- [Rish shell](pages/RISH_cn.md)
 - [Annotations](#annotations)
 - [License](#license)
 
@@ -646,7 +645,7 @@ Shizuku 允许普通应用程序在非root 设备上使用 ADB 直接使用权�
 #### MIUI
 
 * [Aura](https://github.com/tgvdufuture/Aura) - 适用于 POCO X8 Pro 的自定义 RGB 通知 LED 应用，支持按应用、联系人和群组设置颜色和动画 `MIT`
-* [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - Bluetooth codec fix for Xiaomi HyperOS: restores each earphone's chosen codec and bitrate after A2DP reconnects using Shizuku plus accessibility UI automation. `GPL-3.0`
+* [CodecTweaker](https://github.com/Halo0sama/CodecTweaker) - 在小米 HyperOS 上，耳机重连后自动恢复为该耳机选定的蓝牙编解码器和码率。Shizuku 可协助接入新耳机；无障碍自动化仅为可选备用方案，默认关闭。 `GPL-3.0`
 * [FiveGSwitcher](https://play.google.com/store/apps/details?id=com.ysy.switcherfiveg) `Paid` 💰 - HyperOS/MIUI 5G快捷开关 `GPL-3.0` [(源代码)](https://github.com/ysy950803/FiveGSwitcher)
 * [FxxkMIUIAd](https://github.com/qhy040404/FxxkMIUIAd) - 以最低成本关闭 MIUI 广告 `Apache-2.0`
 * [HyperOS FCM Fix](https://github.com/dingwen07/hyperos-fcm-fix) - 在 HyperOS 上保持 Google Play 服务不受限制，确保 FCM 推送通知准时送达 `GPL-3.0`

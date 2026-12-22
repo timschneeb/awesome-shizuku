@@ -40,6 +40,7 @@ This sublist only contains applications that are closed-source.
 
 ### AI agents
 
+* [HachiNeo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android AI coding workstation running official Antigravity CLI/Gemini and 329 no-root Termux tools locally, with Android 16+ Work Island and optional Shizuku wireless activation & device MCP. `Proprietary`
 * [Oktobot](https://github.com/seko121/oktobot-releases) - AI agent that controls your phone through chat and voice. Optional Shizuku support keeps its accessibility service running after crashes or reboots. `Proprietary`
 
 ### Android Auto
@@ -107,6 +108,7 @@ This sublist only contains applications that are closed-source.
 
 ### Network
 
+* [BandLock](https://github.com/nourddinak/BandLock) - Locks Wi-Fi to 5 GHz or 2.4 GHz per network, so the phone stops jumping to the slow band of a same-name router or repeater. Shizuku grants permissions in one tap and switches access points instantly. No root, no ads. `Proprietary`
 * [Netmonitor](https://play.google.com/store/apps/details?id=com.parizene.netmonitor) `Ads` `IAP` 💰 - Monitor cellular (2G/3G/4G/5G) and WiFi networks: signal strength, cell tower info and network diagnostics `Proprietary`
 * [NetWall](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) `IAP` 💰 - Another app firewall that doesn't depend on a local VPN or root `Proprietary`
 
@@ -134,14 +136,16 @@ This sublist only contains applications that are closed-source.
 * [AppDash](https://play.google.com/store/apps/details?id=flar2.appdashboard) `7-day trial` `Paid` 💰 - An app manager that makes it easy to manage APKs and apps installed on your device `Proprietary`
 * [Ice Box](https://play.google.com/store/apps/details?id=com.catchingnow.icebox) `IAP` 💰 - Freeze or hide apps using Shizuku `Proprietary`
 * [Package Name Scripter](https://play.google.com/store/apps/details?id=in.ms.packagenamesscripter) - Manage installed apps using Shizuku or create ADB scripts to enable, disable, uninstall, reinstall, or run other app-related ADB commands. `Proprietary`
+* [TrimGuard](https://play.google.com/store/apps/details?id=zret.cacgimrt) `IAP` 💰 - Clears the cache of all apps with one tap through pm trim-caches and Shizuku. Shows the cache size of each app, sorts by it, and has a 4×1 widget and a per-brand Shizuku setup guide. `Proprietary`
 
 ### Terminals
+
 
 * [ShizuShell](https://play.google.com/store/apps/details?id=com.noxinfinity.shell) - ADB shell using Shizuku `Proprietary`
 
 
 > [!NOTE]
-> Using [rish](pages/RISH.md), you can create a local ADB shell with any terminal emulator, such as Termux.
+> Using [rish](RISH.md), you can create a local ADB shell with any terminal emulator, such as Termux.
 
 ### Vendor-specific
 
