@@ -528,12 +528,12 @@ Pull requests são bem-vindos. Veja [Contribuindo](CONTRIBUTING.md) para dicas. 
 ### Productivity
 
 * [Blink](https://github.com/character-flat/Blink) - Timer persistente e altamente personalizável para cuidado com os olhos pela regra 20-20-20, que usa o Shizuku para se colocar na lista de exceções das otimizações de bateria do Android `GPL-3.0`
-* [ClipHistory](https://github.com/saroo98/cliphistory-android) - ClipHistory seamlessly saves the text you copy, so you can find and copy it again later. Works with any keyboard, with one-tap copy from Quick Settings and a super clean, highly customizable design. Passwords auto-delete if you want, and screenshots are blocked. Encrypted, private and 100% offline. `MIT`
 * [Cresto](https://github.com/Nevodev/Cresto) - App de tarefas com captura por IA, sincronização de calendário e lembretes; sua extração da tela atual pelas Configurações rápidas captura a tela por acesso ao shell via Shizuku. `Apache-2.0`
 * [Curbox](https://f-droid.org/packages/neth.iecal.curbox/) ✨ - Ferramenta para reduzir o vício em tela e ver análises de uso `GPL-3.0` [(Código-fonte)](https://github.com/curbox-app/curbox-android)
 * [DetoxDroid](https://github.com/flxapps/DetoxDroid) - Detox digital: use o seu celular em vez de deixar que ele use você `GPL-3.0`
 * [HyperCopy](https://github.com/1812z/HyperCopy) - Ferramenta que leva da área de transferência ao app, observando links copiados e abrindo-os direto no app certo via monitoramento por Shizuku ou LSPosed. `Proprietary`
 * [input-leaf](https://github.com/anasvhora284/input-leaf) - Cliente Android para Input Leap/Deskflow: controle o celular com o mouse e o teclado do PC pela rede local usando injeção de entrada via Shizuku, sem root. `Apache-2.0`
+* [Klipino](https://github.com/saroo98/klipino) - Histórico de textos e imagens da área de transferência, totalmente offline. Usa o Shizuku para registrar cópias em segundo plano. Pesquise, fixe e organize itens em pastas e copie-os pelas configurações rápidas com qualquer teclado. `GPL-3.0-only`
 * [quickdash](https://github.com/Balajitechlabs/quickdash) - Painel de produtividade flutuante com cobrança via UPI/PayPal e atalhos de chat; uma ponte Shizuku libera recursos privilegiados do sistema. `GPL-3.0`
 * [Sefirah](https://github.com/shrimqy/Sefirah-Android) - Integração Windows-Android para sincronizar área de transferência, notificações, arquivos, SMS e chamadas; o Shizuku habilita a área de transferência no Android 10+. `GPL-3.0`
 
