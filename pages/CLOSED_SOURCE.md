@@ -40,6 +40,7 @@ This sublist only contains applications that are closed-source.
 
 ### AI agents
 
+* [Codnexture](https://github.com/chenshi723/codnexture/blob/main/README.en.md) - Pure-native 144Hz Android AI coding workstation running official OpenAI Codex (16KB arm64) and 329+ no-root Termux tools locally, with Shizuku wireless ADB activation, priv shell & DroidHand device MCP. `Proprietary`
 * [HachiNeo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android AI coding workstation running official Antigravity CLI/Gemini and 329 no-root Termux tools locally, with Android 16+ Work Island and optional Shizuku wireless activation & device MCP. `Proprietary`
 * [Oktobot](https://github.com/seko121/oktobot-releases) - AI agent that controls your phone through chat and voice. Optional Shizuku support keeps its accessibility service running after crashes or reboots. `Proprietary`
 
