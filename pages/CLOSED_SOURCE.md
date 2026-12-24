@@ -66,6 +66,7 @@ This sublist only contains applications that are closed-source.
 * [UbikiTouch](https://play.google.com/store/apps/details?id=eu.toneiv.ubktouch) `IAP` 💰 - Add custom swipe-from-edge gestures to Android `Proprietary`
 * [zFont 3](https://play.google.com/store/apps/details?id=com.htetznaing.zfont2) `Ads` `IAP` 💰 - Emoji & Font Changer `Proprietary`
 * [YonoDuck Bata](https://github.com/yonukitube/YonoDuck) - An interactive floating Android pet with Shizuku-powered touch interaction. `Proprietary`
+* [Bar-6](https://github.com/arcanosatan666/Bar-6) - Android status bar customization with iOS 27, HyperOS 4, One UI 9 and realme UI styles, dual SIM, millisecond clock, notification icons and Shizuku-powered original status bar hiding. `Proprietary`
 
 ### Development utilities
 
