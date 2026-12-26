@@ -117,6 +117,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
 * [Freefall](https://github.com/colonelpanic8/freefall) - Native Android client for OpenAI Skydive with live voice, click-through screen annotations, and Shizuku-powered screen capture and touch input. Requires Skydive access. `MIT`
 * [HachiNeo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android AI coding workstation running official Antigravity CLI/Gemini and 329 no-root Termux tools locally, with Android 16+ Work Island and optional Shizuku wireless activation & device MCP. `AGPL-3.0`
 * [Hermes Agent](https://github.com/adybag14-cyber/hermes-agent) - Hermes Agent port for Android with a Shizuku privileged shell bridge for on-device actions. `MIT`
+* [Lamsa Agent](https://www.lamsa-agent.cv) - Open-source AI phone agent and mobile coding workspace for Android with Accessibility and Shizuku automation, Plan/Build modes, BYOK, and MCP connectors. `MIT` [(Source code)](https://github.com/atr7a/Lamsa)
 * [OmniBot](https://github.com/omnimind-ai/OmniBot) - On-device AI agent with terminal, web browsing, device control, and system integration `GPL-3.0`
 * [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android/blob/main/README_EN.md) - Automates actions on your device using the AutoGLM vision language model `GPL-3.0`
 * [OpenCyvis](https://github.com/opencyvis/opencyvis-phone) - Open-source AI phone that sees your screen and operates apps from natural language tasks, works in the background `Apache-2.0`
