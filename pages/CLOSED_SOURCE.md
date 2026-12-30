@@ -115,6 +115,7 @@ This sublist only contains applications that are closed-source.
 
 * [Battery Guru](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) `Ads` `IAP` 💰 - Battery health monitor with actual capacity in mAh, charging speed, temperature and usage tracking. Can request additional permissions via Shizuku. `Proprietary`
 * [Battery Health Tracker](https://github.com/FrancescoMin/batteryhealthtracker) - Advanced hardware battery health, dynamic BMS telemetry, and degradation tracker for Oppo, OnePlus, Realme, Samsung, and Nothing devices via Shizuku. `Proprietary` `No Ads`
+* [Charge Control](https://play.google.com/store/apps/details?id=com.rhs.ccontrol) `Ads` `IAP` 💰 - Turns on the phone's own battery charge limit through Shizuku on supported Samsung, Pixel, OnePlus, Oppo, Realme and Nothing phones, and puts the old setting back when switched off. `Proprietary`
 * [Extinguish](https://play.google.com/store/apps/details?id=own.moderpach.extinguish) - Extinguish turns your screen off but keeps your device awake `Proprietary`
 * [FDE.AI](https://github.com/feravolt/FDE.AI-docs/releases) `IAP` 💰 - All-in-One optimizer for Android `Proprietary`
 * [Nightcap](https://play.google.com/store/apps/details?id=com.sleepshutdown.app) `IAP` 💰 - Power off your phone automatically for focus, sleep or any scheduled time you pick `Proprietary`
@@ -131,6 +132,7 @@ This sublist only contains applications that are closed-source.
 ### Software management
 
 * [APKMirror Installer](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod) `Ads` `IAP` 💰 - Helper app to install .apkm, .xapk and .apks app bundles as well as regular APK files `Proprietary`
+* [App Freezer](https://play.google.com/store/apps/details?id=com.rhs.appfreezer) `Ads` `IAP` 💰 - Freezes user and system apps through Shizuku, checks that each freeze held, and refreezes after use. Groups, schedules, and a bloatware list with safety notes. `Proprietary`
 * [App Ops](https://play.google.com/store/apps/details?id=rikka.appops) `Ads` `IAP` 💰 -  Manage application permissions without root `Proprietary`
 * [AppDash](https://play.google.com/store/apps/details?id=flar2.appdashboard) `7-day trial` `Paid` 💰 - An app manager that makes it easy to manage APKs and apps installed on your device `Proprietary`
 * [Ice Box](https://play.google.com/store/apps/details?id=com.catchingnow.icebox) `IAP` 💰 - Freeze or hide apps using Shizuku `Proprietary`
