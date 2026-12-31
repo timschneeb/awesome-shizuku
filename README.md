@@ -412,6 +412,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
   * [Omnify](https://github.com/Victor-root/Omnify) - Droid-ify fork that also installs apps from external sources, with a Shizuku installer and a Works with Shizuku discovery row. `GPL-3.0`
 * [ffupdater](https://f-droid.org/packages/de.marmaro.krt.ffupdater/) - FFUpdater: Updater for privacy-friendly browser `GPL-3.0` [(Source code)](https://github.com/Tobi823/ffupdater)
 * [florid](https://github.com/Nandanrmenon/florid) - Material3 F‑Droid Client `GPL-3.0`
+* [GitHub-Rock](https://github.com/Sayanthrock-Developer/GitHub-Rock) - Android GitHub client and app store for GitHub releases, with optional Shizuku/Sui installer for downloaded APKs `Apache-2.0`
 * [GitHub-Store](https://f-droid.org/packages/zed.rainxch.githubstore/) - App store for GitHub releases with discovery function `Apache-2.0` [(Source code)](https://github.com/komi-store/komi-store)
 * [instafel](https://github.com/mamiiblt/instafel) - Updater app for Instafel, an Instagram mod `MIT`
 * [InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) ✨ - Modern and functional Android app installer replacement `GPL-3.0`
