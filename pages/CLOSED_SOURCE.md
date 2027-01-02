@@ -60,6 +60,7 @@ This sublist only contains applications that are closed-source.
 ### Customization
 
 * [AAAD](https://github.com/shmykelsa/AAAD) `IAP` 💰 - Downloads popular Android Auto 3rd party apps and installs on Android Auto `Proprietary`
+* [DX Fan Switcher](https://play.google.com/store/apps/details?id=com.fanrecent.switcher) `IAP` `7-day trial` 💰 - One-handed fan-shaped recent apps switcher with edge gestures and a shortcut pie. An optional free companion APK (FRG-Key) lets it use Shizuku for faster recent-task capture and sliding out the Google feed page. `Proprietary`
 * [GMD Gestures](https://play.google.com/store/apps/details?id=com.goodmooddroid.gestures) `IAP` 💰 - Create system-wide multitouch and custom-drawn gestures anywhere on the screen to navigate, launch apps and shortcuts, or control device settings. `Proprietary`
 * [SetEdit: Settings Editor](https://play.google.com/store/apps/details?id=com.netvor.settings.database.editor) - View and edit settings from the system, global, and secure tables `Proprietary`
 * [UbikiTouch](https://play.google.com/store/apps/details?id=eu.toneiv.ubktouch) `IAP` 💰 - Add custom swipe-from-edge gestures to Android `Proprietary`
