@@ -134,6 +134,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
 ### Android Auto
 
 * [AARE](https://github.com/prototux/AARE) - Open-source phone-side Android Auto reimplementation with navigation, media and messaging; Shizuku routes car audio without root `GPL-3.0`
+* [CarWeb](https://github.com/fcaronte/CarWeb) - Web browser and media player for Android Auto, with a direct mode that acts as the car's head unit; Shizuku shows phone apps on the car screen, captures their audio and starts Android Auto's head unit server `GPL-3.0-or-later`
 * [Flywheel](https://github.com/Benjamin-Wiegand/Flywheel) - Free and open source alternative to Android Auto aimed at de-googled phones, compatible with existing headunits; Shizuku is used for app embedding and call-audio capture. `GPL-3.0`
 * [Open Headunit](https://github.com/andreknieriem/open-headunit) - Turn an Android tablet or phone into an Android Auto receiver with wired USB, native wireless and dongle support; optionally uses Shizuku to pause Wi-Fi scans during wireless connections. `AGPL-3.0`
     * [DiAuto](https://github.com/shihabal3amri/DiAuto) - Fork of Open Headunit focused only on BYD cars `AGPL-3.0`
