@@ -197,6 +197,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints. Closed
 * [Myna Call Recorder](https://github.com/joroizin/myna-call-recorder) - Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission. `MIT`
 * [revenge-manager](https://github.com/revenge-mod/revenge-manager) - Discord modding tool. Another continuation of the abandoned Bunny-Manager project `OSL-3.0`
 * [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) ✨ - ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! `GPL-3.0`
+* [SimBridge](https://github.com/ttabouch12/simbridge) - Uses the SIM of one Android phone on another over Wi-Fi: calls ring in the system Phone app, plus SMS, MMS and remote controls. Shizuku gives the SIM phone access to call audio, without root. `GPL-2.0-or-later`
 * [TxtNet-Browser](https://github.com/lukeaschenbrenner/TxtNet-Browser) - An app that lets you browse the web over SMS `GPL-3.0`
 * [Voice SIP Agent](https://github.com/sparkcyf/android-voice-sip-agent) - Turns an Android phone into a cellular-to-SIP gateway: bridges incoming and outgoing calls and their audio to a SIP account or PBX through Shizuku, without root `GPL-2.0`
 
